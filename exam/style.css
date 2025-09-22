@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 50px;
+}
+form {
+  width: 300px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+label {
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+input.error {
+  border: 2px solid red;
+}
+span.error {
+  color: red;
+  font-size: 13px;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background: #218838;
+}
+#successMessage {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+}
